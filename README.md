@@ -12,6 +12,10 @@
 
 Devulapalli Shyam Prasad, Srinivasa Rao Chanamallu, Kodati Satya Prasad. "Optimized deformable convolution network for detection and mitigation of ocular artifacts from EEG signal." *Multimedia Tools and Applications* 81(21), 30841–30879 (2022). [doi:10.1007/s11042-022-12874-4](https://doi.org/10.1007/s11042-022-12874-4) · [Europe PMC](https://europepmc.org/article/PMC/PMC8989407)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 2, "Performance Analysis after removing ocular artifacts without semi-simulated data generation in terms of the correlation coefficient for all 9 subjects". For each of 9 subjects it lists 22 electrodes and the correlation coefficient of five methods: PSO-DCN [28], GWO-DCN [6], DPE-EWA-DCN [21], EFO-DCN [44] and the proposed DS-EFO-DCN.
@@ -229,7 +233,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated.** None in the article.
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
